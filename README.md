@@ -1,2 +1,3 @@
 # X-Learning
-X++ codes in github to learn about github and github copilot.
+
+Microsoft Dynamics 365 Finance & Operations (D365FO) X++ learning repository containing development examples, Chain of Command (CoC) implementations, form extensions, data entities, integrations, debugging techniques, and customization scenarios.
